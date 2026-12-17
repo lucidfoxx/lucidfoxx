@@ -77,17 +77,6 @@ location : West Bengal, India
 
 Cybersecurity services — [technosticsgroup.com](https://technosticsgroup.com/).
 
-### [Annapurna](https://github.com/lucidfoxx/Annapurna)
-
-A food rescue and redistribution platform connecting food donors, NGOs, volunteers, and platform administrators. Built with a React frontend, a FastAPI backend, and a MySQL database.
-
-### [Leetcode](https://github.com/lucidfoxx/Leetcode)
-
-Python 3 solutions to LeetCode problems, organized by topic.
-
-### [Sudoku](https://github.com/lucidfoxx/Sudoku)
-
-A Sudoku solver written in Python.
 
 More experiments and notes live in my [public repositories](https://github.com/lucidfoxx?tab=repositories).
 
