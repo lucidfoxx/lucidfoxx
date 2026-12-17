@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="Pixel folder icon">
+  <!-- EDIT: Small pixel folder icon colours -->
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="5" width="12" height="5" fill="#2A190E"/>
+    <rect x="2" y="8" width="24" height="17" fill="#2A190E"/>
+    <rect x="4" y="7" width="8" height="3" fill="#E8C15A"/>
+    <rect x="4" y="10" width="20" height="13" fill="#C9A227"/>
+    <rect x="4" y="10" width="20" height="3" fill="#E8C15A"/>
+    <rect x="4" y="21" width="20" height="2" fill="#8A6E2B"/>
+    <rect x="6" y="14" width="6" height="2" fill="#F2A33A"/>
+    <rect x="16" y="14" width="4" height="2" fill="#F2A33A"/>
+  </g>
+</svg>

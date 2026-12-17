@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Pixel-art night ground strip with a lantern-lit signpost, small plants, and a blinking terminal prompt</title>
+
+  <defs>
+    <!-- EDIT: Footer sky gradient colours -->
+    <linearGradient id="footer-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0806"/>
+      <stop offset="1" stop-color="#17110C"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    /* EDIT: Footer animation timing */
+    .tw1 { animation: twinkle 3.8s ease-in-out infinite; }
+    .tw2 { animation: twinkle 5.2s ease-in-out 0.9s infinite; }
+    .tw3 { animation: twinkle 4.4s ease-in-out 1.7s infinite; }
+    .cursor { animation: blinkCursor 1.2s steps(1) infinite; }
+    .glow { opacity: 0.05; animation: glowPulse 4.2s ease-in-out infinite; }
+    @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    @keyframes blinkCursor { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.05; } 50% { opacity: 0.12; } }
+    @media (prefers-reduced-motion: reduce) {
+      .tw1, .tw2, .tw3, .cursor, .glow { animation: none !important; }
+    }
+  </style>
+
+  <!-- EDIT: Footer background -->
+  <rect width="1000" height="150" fill="url(#footer-sky)"/>
+
+  <!-- Twinkling stars -->
+  <g shape-rendering="crispEdges">
+    <rect class="tw1" x="42" y="24" width="3" height="3" fill="#F4E9D8"/>
+    <rect class="tw2" x="104" y="46" width="2" height="2" fill="#E8C15A"/>
+    <rect class="tw3" x="188" y="18" width="4" height="4" fill="#F4E9D8"/>
+    <rect class="tw1" x="248" y="58" width="2" height="2" fill="#F2A33A"/>
+    <rect class="tw2" x="332" y="30" width="3" height="3" fill="#F4E9D8"/>
+    <rect class="tw3" x="402" y="70" width="2" height="2" fill="#E8C15A"/>
+    <rect class="tw1" x="470" y="24" width="3" height="3" fill="#F4E9D8"/>
+    <rect class="tw2" x="548" y="52" width="2" height="2" fill="#F2A33A"/>
+    <rect class="tw3" x="612" y="18" width="2" height="2" fill="#F4E9D8"/>
+    <rect class="tw1" x="664" y="64" width="3" height="3" fill="#E8C15A"/>
+    <rect class="tw2" x="712" y="30" width="2" height="2" fill="#F4E9D8"/>
+    <rect class="tw3" x="792" y="48" width="3" height="3" fill="#E8C15A"/>
+    <rect class="tw1" x="846" y="22" width="2" height="2" fill="#B9A184"/>
+    <rect class="tw2" x="904" y="66" width="2" height="2" fill="#F4E9D8"/>
+    <rect class="tw3" x="958" y="36" width="3" height="3" fill="#F4E9D8"/>
+    <g class="tw2" fill="#E8C15A">
+      <rect x="276" y="34" width="10" height="3"/><rect x="279" y="31" width="4" height="8"/>
+    </g>
+    <g class="tw1" fill="#F2A33A">
+      <rect x="880" y="40" width="8" height="3"/><rect x="883" y="37" width="3" height="8"/>
+    </g>
+  </g>
+
+  <!-- Far ground silhouette -->
+  <g shape-rendering="crispEdges">
+    <path d="M0 150 V104 H64 V92 H132 V106 H206 V98 H286 V110 H366 V96 H452 V108 H540 V94 H628 V106 H716 V92 H806 V106 H886 V98 H958 V108 H1000 V150 Z" fill="#15100C"/>
+  </g>
+
+  <!-- Signpost with pixel arrow and hanging lantern -->
+  <g shape-rendering="crispEdges">
+    <rect class="glow" x="138" y="92" width="44" height="36" fill="#F2A33A"/>
+    <rect x="122" y="94" width="16" height="22" fill="#1A120C"/>
+    <rect x="126" y="96" width="8" height="20" fill="#4D3A26"/>
+    <rect x="127" y="98" width="2" height="14" fill="#8A6E4B"/>
+    <rect x="94" y="66" width="72" height="30" fill="#1A120C"/>
+    <rect x="98" y="70" width="64" height="22" fill="#241B13"/>
+    <rect x="100" y="72" width="60" height="2" fill="#4D3A26"/>
+    <!-- Arrow pointing right -->
+    <rect x="108" y="79" width="26" height="5" fill="#F2A33A"/>
+    <rect x="134" y="75" width="4" height="13" fill="#F2A33A"/>
+    <rect x="138" y="77" width="4" height="9" fill="#F2A33A"/>
+    <rect x="142" y="79" width="4" height="5" fill="#F2A33A"/>
+    <!-- Lantern -->
+    <rect x="160" y="96" width="2" height="4" fill="#4D3A26"/>
+    <rect x="152" y="100" width="16" height="4" fill="#4D3A26"/>
+    <rect x="150" y="104" width="20" height="12" fill="#1A120C"/>
+    <rect x="154" y="106" width="12" height="8" fill="#F2A33A"/>
+    <rect x="156" y="107" width="3" height="4" fill="#F4E9D8"/>
+    <rect x="152" y="114" width="16" height="2" fill="#4D3A26"/>
+  </g>
+
+  <!-- Terminal prompt box on the ground -->
+  <g shape-rendering="crispEdges">
+    <rect x="718" y="74" width="172" height="42" fill="#1A120C"/>
+    <rect x="722" y="78" width="164" height="34" fill="#120E0A"/>
+    <rect x="726" y="78" width="156" height="2" fill="#33261A"/>
+    <rect x="734" y="88" width="4" height="4" fill="#C9A227"/>
+  </g>
+  <g font-family="'Courier New', Courier, monospace">
+    <text x="748" y="103" font-size="18" font-weight="700" fill="#F2A33A">$</text>
+    <rect class="cursor" x="768" y="86" width="10" height="18" fill="#F2A33A"/>
+  </g>
+
+  <!-- Small plants, mushroom and rock -->
+  <g shape-rendering="crispEdges">
+    <rect x="236" y="108" width="3" height="8" fill="#4D3A26"/>
+    <rect x="230" y="106" width="7" height="3" fill="#C9A227"/>
+    <rect x="240" y="102" width="7" height="3" fill="#F2A33A"/>
+    <rect x="262" y="104" width="3" height="12" fill="#4D3A26"/>
+    <rect x="256" y="102" width="7" height="3" fill="#C9A227"/>
+    <rect x="266" y="98" width="7" height="3" fill="#F2A33A"/>
+    <rect x="304" y="105" width="4" height="11" fill="#F4E9D8"/>
+    <rect x="296" y="99" width="20" height="6" fill="#E8751A"/>
+    <rect x="300" y="101" width="4" height="2" fill="#F4E9D8"/>
+    <rect x="308" y="101" width="4" height="2" fill="#F4E9D8"/>
+    <rect x="560" y="106" width="24" height="10" fill="#1A120C"/>
+    <rect x="564" y="102" width="16" height="5" fill="#33261A"/>
+    <rect x="566" y="107" width="8" height="2" fill="#4D3A26"/>
+    <rect x="612" y="108" width="3" height="8" fill="#4D3A26"/>
+    <rect x="606" y="106" width="7" height="3" fill="#C9A227"/>
+    <rect x="616" y="102" width="7" height="3" fill="#F2A33A"/>
+    <rect x="944" y="108" width="3" height="8" fill="#4D3A26"/>
+    <rect x="938" y="106" width="7" height="3" fill="#C9A227"/>
+    <rect x="948" y="102" width="7" height="3" fill="#F2A33A"/>
+  </g>
+
+  <!-- Pixel ground strip -->
+  <g shape-rendering="crispEdges">
+    <rect x="0" y="116" width="1000" height="36" fill="#241A12"/>
+    <rect x="0" y="116" width="1000" height="4" fill="#C9A227"/>
+    <rect x="0" y="116" width="1000" height="2" fill="#F2A33A"/>
+    <rect x="0" y="136" width="1000" height="2" fill="#1A120C"/>
+    <g fill="#1A120C">
+      <rect x="52" y="120" width="2" height="30"/><rect x="124" y="120" width="2" height="30"/>
+      <rect x="196" y="120" width="2" height="30"/><rect x="268" y="120" width="2" height="30"/>
+      <rect x="340" y="120" width="2" height="30"/><rect x="412" y="120" width="2" height="30"/>
+      <rect x="484" y="120" width="2" height="30"/><rect x="556" y="120" width="2" height="30"/>
+      <rect x="628" y="120" width="2" height="30"/><rect x="700" y="120" width="2" height="30"/>
+      <rect x="772" y="120" width="2" height="30"/><rect x="844" y="120" width="2" height="30"/>
+      <rect x="916" y="120" width="2" height="30"/><rect x="988" y="120" width="2" height="30"/>
+    </g>
+    <rect x="86" y="128" width="24" height="6" fill="#2C2016"/>
+    <rect x="368" y="140" width="32" height="6" fill="#2C2016"/>
+    <rect x="676" y="126" width="24" height="6" fill="#2C2016"/>
+    <rect x="870" y="142" width="28" height="6" fill="#2C2016"/>
+    <rect x="320" y="142" width="6" height="6" fill="#C9A227"/>
+    <rect x="586" y="126" width="6" height="6" fill="#8A6E4B"/>
+    <rect x="952" y="134" width="6" height="6" fill="#C9A227"/>
+  </g>
+
+  <!-- Footer frame lines -->
+  <rect x="0" y="0" width="1000" height="2" fill="#4D3A26"/>
+  <rect x="0" y="148" width="1000" height="2" fill="#4D3A26"/>
+</svg>

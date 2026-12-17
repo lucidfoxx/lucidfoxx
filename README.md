@@ -1,127 +1,108 @@
-<!-- ============================================================
-     Sk Sahinoor Rahaman · lucidfoxx
-     Palette: #0A0F1C (bg) · #22D3EE (cyan) · #14B8A6 (teal) · #3B82F6 (blue)
-     ============================================================ -->
+<!--
+  ============================================================
+  Sk Sahinoor Rahaman · lucidfoxx · GitHub profile README
+  Theme: 16-bit platformer + retro terminal
 
+  Palette
+    night black   #0A0806 / #120E0A
+    warm browns   #241A12 / #33261A / #4D3A26
+    amber/orange  #F2A33A / #E8751A
+    muted gold    #C9A227 / #E8C15A
+    warm cream    #F4E9D8
+
+  HOW TO EDIT
+    See CUSTOMIZATION.md for a beginner-friendly guide.
+    All artwork is original SVG stored in assets/.
+    Section comments like the one below mark editable areas.
+  ============================================================
+-->
+
+<!-- EDIT: Game HUD labels and panel colours live in assets/hud.svg -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0A0F1C,55:0E7490,100:22D3EE&section=header&text=Sk%20Sahinoor%20Rahaman&fontSize=42&fontColor=E6F1FF&fontAlignY=40&desc=Learning%20%C2%B7%20Building%20%C2%B7%20Understanding%20how%20software%20works&descSize=15&descColor=BFEFFF&descAlignY=62&animation=fadeIn" alt="Banner: Sk Sahinoor Rahaman - Learning, building, understanding how software works" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=560&height=44&lines=Hi%2C+I'm+Sahinoor.;B.Tech+CSE+(AI+%26+ML)+student.;Exploring+backend+development.;Learning%2C+building%2C+and+experimenting." alt="Typing animation: Hi, I'm Sahinoor. B.Tech CSE (AI & ML) student. Exploring backend development. Learning, building, and experimenting." />
-
-<br/>
-
-<img src="https://img.shields.io/badge/B.Tech_CSE-AI_%26_ML-0A0F1C?style=for-the-badge&labelColor=0A0F1C&color=22D3EE" alt="B.Tech CSE, AI and ML" />
-<img src="https://img.shields.io/badge/TINT-Techno_International_New_Town-0A0F1C?style=for-the-badge&labelColor=0A0F1C&color=14B8A6" alt="Techno International New Town" />
-<img src="https://img.shields.io/badge/Focus-Backend_Development-0A0F1C?style=for-the-badge&labelColor=0A0F1C&color=3B82F6" alt="Focus: Backend Development" />
-
+  <img src="assets/hud.svg" width="100%" alt="Game HUD: Player 1, lucidfoxx, student, West Bengal, India, online" />
 </div>
 
-<br/>
+<!-- EDIT: Hero scene artwork lives in assets/hero.svg -->
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Pixel-art night platformer scene with a fox mascot beside a retro terminal" />
+</p>
 
-## `~/about`
+<!-- EDIT: Profile introduction (name and student identity) -->
+<h1 align="center">Sk Sahinoor Rahaman</h1>
+
+<!-- EDIT: Education and location -->
+<p align="center">
+  <strong>Student</strong> · B.Tech in Computer Science and Engineering (AI/ML)<br/>
+  Techno International New Town (TINT)<br/>
+  West Bengal, India
+</p>
+
+<!-- EDIT: About section -->
+## <img src="assets/pixel-terminal.svg" width="25" height="25" alt="" align="absmiddle" /> ~/about
+
+<!-- EDIT: About introduction paragraph -->
+I'm a Computer Science and Engineering (AI/ML) student at Techno International New Town. I like getting close to the machine: how a request travels through a server, how data is stored and queried, and how the tools in a Linux terminal fit together. I learn best by building small things, taking them apart, and figuring out why they work.
+
+<!-- EDIT: Terminal title bar artwork lives in assets/terminal-bar.svg -->
+<img src="assets/terminal-bar.svg" width="100%" alt="Retro terminal window title bar: sahinoor at lucidfoxx, about directory" />
 
 ```console
-sahinoor@lucidfoxx:~$ whoami
-Sk Sahinoor Rahaman  (lucidfoxx)
-
 sahinoor@lucidfoxx:~$ cat about.txt
-role       : B.Tech student, Computer Science & Engineering (AI & ML)
-college    : Techno International New Town (TINT)
-focus      : Python, backend development, REST APIs, databases , projects
-also into  : JavaScript, React, Linux , Java , AI/ML, open-source development
-approach   : learn by building real projects, break things, read the internals
-curious    : how software actually works under the hood
-
-sahinoor@lucidfoxx:~$ echo $STATUS
-still learning, shipping small things, getting better every week
+name     : Sk Sahinoor Rahaman
+role     : Student
+degree   : B.Tech CSE (AI/ML)
+college  : Techno International
+           New Town (TINT)
+location : West Bengal, India
 ```
 
-I'm an engineering student who learns best by building. I care less about memorizing frameworks and more about understanding what happens underneath: how a request travels through a server, how a query hits a database, how tools in a Linux terminal fit together.
+<!-- EDIT: Fox mascot portrait artwork lives in assets/fox-mascot.svg. Change width to resize it. -->
+<p align="center">
+  <img src="assets/fox-mascot.svg" width="116" alt="Pixel-art fox mascot sitting on a dark panel" />
+</p>
 
-<br/>
+<!-- EDIT: Interests -->
+## <img src="assets/pixel-star.svg" width="25" height="25" alt="" align="absmiddle" /> ~/interests
 
-## `~/stack`
+- **Backend development** — APIs, databases, and the server-side logic behind applications.
+- **Full-stack development** — connecting interfaces with the systems underneath them.
+- **Linux** — the terminal and the tools that make a machine work.
+- **Data Structures and Algorithms** — breaking problems down and reasoning about efficient solutions.
+- **Software engineering** — building software that stays clear, reliable, and maintainable.
 
-<table>
-  <tr>
-    <td width="140"><b>Languages</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=python,js,java&theme=dark" alt="Python, JavaScript, Java" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frameworks</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=fastapi,react&theme=dark" alt="FastAPI, React" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=sqlite,postgres&theme=dark" alt="SQLite, PostgreSQL" />
-      <img src="https://img.shields.io/badge/SQLAlchemy-ORM-0A0F1C?style=for-the-badge&labelColor=0A0F1C&color=22D3EE" alt="SQLAlchemy ORM" />
-      <br/>
-      <sub>PostgreSQL: currently exploring</sub>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,ubuntu&theme=dark" alt="Git, GitHub, Linux, VS Code, Ubuntu" />
-    </td>
-  </tr>
-</table>
+<!-- EDIT: Project showcase: add, edit, or remove project blocks below -->
+## <img src="assets/pixel-folder.svg" width="25" height="25" alt="" align="absmiddle" /> ~/projects
 
-<br/>
+### [Technostics Group](https://technosticsgroup.com/)
 
-## `~/learning`
+Cybersecurity services — [technosticsgroup.com](https://technosticsgroup.com/).
 
-```diff
-+ Backend architecture
-+ REST API development
-+ Database management
-+ The Python ecosystem
-+ AI/ML fundamentals
-+ Linux and developer tooling
-```
+### [Annapurna](https://github.com/lucidfoxx/Annapurna)
 
-<br/>
+A food rescue and redistribution platform connecting food donors, NGOs, volunteers, and platform administrators. Built with a React frontend, a FastAPI backend, and a MySQL database.
 
+### [Leetcode](https://github.com/lucidfoxx/Leetcode)
 
-<!-- <div align="center">
+Python 3 solutions to LeetCode problems, organized by topic.
 
-<img src="https://github-readme-stats.vercel.app/api?username=lucidfoxx&show_icons=true&hide_border=true&bg_color=0A0F1C&title_color=22D3EE&icon_color=14B8A6&text_color=9FB3C8&ring_color=22D3EE&count_private=false" alt="GitHub stats for lucidfoxx" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucidfoxx&layout=compact&hide_border=true&bg_color=0A0F1C&title_color=22D3EE&text_color=9FB3C8" alt="Most used languages for lucidfoxx" height="170" /> -->
+### [Sudoku](https://github.com/lucidfoxx/Sudoku)
 
-<br/>
+A Sudoku solver written in Python.
 
-<!-- <img src="https://streak-stats.demolab.com/?user=lucidfoxx&hide_border=true&background=0A0F1C&ring=22D3EE&fire=14B8A6&currStreakNum=E6F1FF&currStreakLabel=22D3EE&sideNums=E6F1FF&sideLabels=9FB3C8&dates=64748B" alt="GitHub contribution streak for lucidfoxx" />
+More experiments and notes live in my [public repositories](https://github.com/lucidfoxx?tab=repositories).
 
-</div>
+<!-- EDIT: Social links (keep only meaningful, working links) -->
+## <img src="assets/pixel-mail.svg" width="25" height="25" alt="" align="absmiddle" /> ~/connect
 
-<br/> -->
+<p align="center">
+  <a href="https://github.com/lucidfoxx"><strong>GitHub</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sahinoor101@gmail.com"><strong>Email</strong></a>
+</p>
 
-## `~/connect`
-
+<!-- EDIT: Footer scene artwork lives in assets/footer.svg and the tagline is the line below it -->
 <div align="center">
-
-<a href="https://github.com/lucidfoxx">
-  <img src="https://img.shields.io/badge/GitHub-lucidfoxx-0A0F1C?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=0A0F1C&color=22D3EE" alt="GitHub profile: lucidfoxx" />
-</a>
-<!-- TODO: replace YOUR_LINKEDIN_URL with your real LinkedIn profile URL -->
-<!-- <a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-add_link-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=14B8A6&labelColor=0A0F1C&color=14B8A6" alt="LinkedIn (placeholder)" />
-</a> -->
-
-<a href="mailto:sahinoor101@gmail.com">
-  <img src="https://img.shields.io/badge/Email-add_address-0A0F1C?style=for-the-badge&logo=gmail&logoColor=3B82F6&labelColor=0A0F1C&color=3B82F6" alt="Email (placeholder)" />
-</a>
-
-<br/><br/>
-
-<sub><code>$ git commit -m "keep learning"</code></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:22D3EE,55:0E7490,100:0A0F1C&section=footer&reversal=true" alt="Footer wave" width="100%" />
-
+  <img src="assets/footer.svg" width="100%" alt="Pixel-art night ground strip with a lantern-lit signpost and a blinking terminal prompt" />
+  <br/>
+  <sub><code>lucidfoxx@tint:~$ git commit -m "keep learning"</code></sub>
 </div>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-labelledby="hud-title">
+  <title id="hud-title">Game HUD: Player 1, lucidfoxx, student, West Bengal, India, online</title>
+
+  <style>
+    /* EDIT: HUD animation timing */
+    .cursor { animation: blink 1.2s steps(1) infinite; }
+    .online { animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .online { animation: none !important; }
+    }
+  </style>
+
+  <!-- EDIT: HUD panel frame colours -->
+  <path d="M18 8 H982 L992 18 V94 L982 104 H18 L8 94 V18 Z" fill="#120E0A" stroke="#4D3A26" stroke-width="2" shape-rendering="crispEdges"/>
+  <path d="M24 14 H976 L986 24 V88 L976 98 H24 L14 88 V24 Z" fill="none" stroke="#241B13" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="18" y="18" width="4" height="4" fill="#C9A227"/>
+  <rect x="978" y="18" width="4" height="4" fill="#C9A227"/>
+  <rect x="18" y="90" width="4" height="4" fill="#8A6E4B"/>
+  <rect x="978" y="90" width="4" height="4" fill="#8A6E4B"/>
+
+  <!-- EDIT: HUD labels. Keep them short so they fit the panel. -->
+  <rect x="420" y="26" width="2" height="60" fill="#33261A"/>
+  <rect x="724" y="26" width="2" height="60" fill="#33261A"/>
+
+  <g font-family="'Courier New', Courier, monospace">
+    <!-- Left block: player handle -->
+    <text x="34" y="44" font-size="14" font-weight="700" fill="#C9A227" letter-spacing="3">PLAYER 1</text>
+    <text x="34" y="86" font-size="44" font-weight="700" fill="#F4E9D8">lucidfoxx</text>
+    <rect class="cursor" x="286" y="57" width="13" height="28" fill="#F2A33A"/>
+
+    <!-- Middle block: identity -->
+    <text x="444" y="54" font-size="24" font-weight="700" fill="#F2A33A">STUDENT</text>
+    <text x="444" y="84" font-size="15" fill="#B9A184">B.TECH CSE (AI/ML)</text>
+
+    <!-- Right block: location and status -->
+    <text x="748" y="54" font-size="18" font-weight="700" fill="#F4E9D8">WEST BENGAL, IN</text>
+    <rect class="online" x="748" y="70" width="10" height="10" fill="#E8C15A"/>
+    <text x="768" y="82" font-size="15" fill="#C9A227" letter-spacing="1">ONLINE</text>
+  </g>
+</svg>

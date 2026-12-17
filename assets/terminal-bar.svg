@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="56" viewBox="0 0 720 56" role="img" aria-labelledby="tbar-title">
+  <title id="tbar-title">Retro terminal window title bar: sahinoor at lucidfoxx, about directory</title>
+
+  <style>
+    /* EDIT: Terminal bar animation timing */
+    .statusBlink { animation: blink 1.6s steps(1) infinite; }
+    @keyframes blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .statusBlink { animation: none !important; } }
+  </style>
+
+  <!-- EDIT: Terminal window bar colours and shape -->
+  <path d="M16 4 H704 L716 16 V56 H4 V16 Z" fill="#17110C" stroke="#4D3A26" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="8" y="10" width="704" height="2" fill="#241B13"/>
+
+  <!-- Window control pixels -->
+  <g shape-rendering="crispEdges">
+    <rect x="22" y="22" width="12" height="12" fill="#E8751A"/>
+    <rect x="42" y="22" width="12" height="12" fill="#F2A33A"/>
+    <rect x="62" y="22" width="12" height="12" fill="#C9A227"/>
+    <rect x="25" y="25" width="6" height="6" fill="#17110C"/>
+    <rect x="45" y="25" width="6" height="6" fill="#17110C"/>
+    <rect x="65" y="25" width="6" height="6" fill="#17110C"/>
+  </g>
+
+  <!-- EDIT: Terminal window title text -->
+  <text x="90" y="35" font-family="'Courier New', Courier, monospace" font-size="18" font-weight="700" fill="#F4E9D8">sahinoor@lucidfoxx : ~/about</text>
+
+  <g font-family="'Courier New', Courier, monospace">
+    <text x="620" y="34" font-size="12" fill="#8A6E4B">TTY 0</text>
+    <rect class="statusBlink" x="676" y="23" width="9" height="9" fill="#F2A33A"/>
+  </g>
+</svg>
